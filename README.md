@@ -1,3 +1,11 @@
+## Requisitos
+
+- java e maven
+```bash
+sudo apt install -y default-jdk maven
+```
+
+## Rodar
 - Compilar
 ```
 mvn clean compile
@@ -6,6 +14,7 @@ mvn clean compile
 ```
 mvn exec:java -Dexec.mainClass="br.edu.projeto1.App"
 ```
-> Isso se deve pela Main estar em App.java
-> Gostei de usar o SQLite Viewer no vscode
-> Renomeie o git clone para projeto-1
+## Considerações
+> A forma de execução se justifica pela Main estar em App.java
+> Recomenda-se usar a extensão SQLite Viewer no vscode
+> Renomeie a pasta do git clone para projeto-1
